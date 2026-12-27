@@ -1,0 +1,1 @@
+ C:\\Users\\SNW1N\\day-trader-android\\.dart_tool\\flutter_build\\1b29ba06eddce1c8c767895ee45a9a73\\build_hooks_result.json: 
