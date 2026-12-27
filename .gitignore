@@ -1,0 +1,21 @@
+# Flutter/Dart generated files
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+/build/
+
+# Android generated files
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Local build outputs
+*.apk
+*.aab

@@ -1,9 +1,0 @@
-com.snw1n.day_trader_mobile.app-main-0 C:\Users\SNW1N\day-trader-android\android\app\src\main\res
-com.snw1n.day_trader_mobile.app-release-1 C:\Users\SNW1N\day-trader-android\android\app\src\release\res
-com.snw1n.day_trader_mobile.app-pngs-2 C:\Users\SNW1N\day-trader-android\build\app\generated\res\pngs\release
-com.snw1n.day_trader_mobile.app-updated_navigation_xml-3 C:\Users\SNW1N\day-trader-android\build\app\generated\updated_navigation_xml\release
-com.snw1n.day_trader_mobile.app-packageReleaseResources-4 C:\Users\SNW1N\day-trader-android\build\app\intermediates\incremental\release\packageReleaseResources\merged.dir
-com.snw1n.day_trader_mobile.app-packageReleaseResources-5 C:\Users\SNW1N\day-trader-android\build\app\intermediates\incremental\release\packageReleaseResources\stripped.dir
-com.snw1n.day_trader_mobile.app-merged-not-compiled-resources-6 C:\Users\SNW1N\day-trader-android\build\app\intermediates\merged-not-compiled-resources\release
-com.snw1n.day_trader_mobile.app-release-7 C:\Users\SNW1N\day-trader-android\build\app\intermediates\merged_res\release\mergeReleaseResources
-gradleHome-0 C:\Users\SNW1N\.gradle
