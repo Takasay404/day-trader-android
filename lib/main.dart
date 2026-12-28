@@ -18,7 +18,7 @@ class DayTraderApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xff175cd3)),
         useMaterial3: true,
         scaffoldBackgroundColor: const Color(0xfff7f9fc),
-        cardTheme: const CardTheme(margin: EdgeInsets.zero),
+        cardTheme: const CardThemeData(margin: EdgeInsets.zero),
       ),
       home: const TraderShell(),
     );
@@ -438,7 +438,7 @@ class WorkflowCard extends StatelessWidget {
     Chip(avatar: Icon(Icons.exit_to_app, size: 16), label: Text('Exit')),
     Chip(avatar: Icon(Icons.shield, size: 16), label: Text('Risk')),
     Chip(avatar: Icon(Icons.account_balance, size: 16), label: Text('Broker')),
-  ]));
+  ])));
 }
 
 class SectionTitle extends StatelessWidget {
