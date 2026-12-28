@@ -658,7 +658,7 @@ class AccountCard extends StatelessWidget {
         Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [Text('MT5 ${account.mode.toUpperCase()}', style: const TextStyle(fontWeight: FontWeight.bold)), Text('${account.login} · ${account.server}')]),
         const SizedBox(height: 12),
         Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [Metric(label: 'Balance', value: '${account.currency} ${account.balance.toStringAsFixed(2)}'), Metric(label: 'Equity', value: '${account.currency} ${account.equity.toStringAsFixed(2)}'), Metric(label: 'Free margin', value: '${account.currency} ${account.marginFree.toStringAsFixed(2)}')]),
-      ]));
+      ])));
 }
 
 class PreviewCard extends StatelessWidget {
@@ -673,7 +673,7 @@ class PreviewCard extends StatelessWidget {
         Text('SL ${preview.sl} · TP ${preview.tp}'),
         Text('Estimated loss ${preview.estimatedLoss.toStringAsFixed(2)} · Margin ${preview.estimatedMargin.toStringAsFixed(2)}'),
         Text('Expires ${DateFormat('HH:mm:ss').format(DateTime.parse(preview.expiresAt).toLocal())}'),
-      ]));
+      ])));
 }
 
 class PositionTile extends StatelessWidget {
@@ -681,7 +681,7 @@ class PositionTile extends StatelessWidget {
   final ForexPosition position;
 
   @override
-  Widget build(BuildContext context) => Card(margin: const EdgeInsets.only(bottom: 8), child: ListTile(title: Text('${position.side.toUpperCase()} ${position.symbol}'), subtitle: Text('${position.volume} lot · Open ${position.priceOpen} · SL ${position.sl} · TP ${position.tp}'), trailing: Text(position.profit.toStringAsFixed(2), style: TextStyle(color: position.profit >= 0 ? Colors.green : Colors.red, fontWeight: FontWeight.bold)));
+  Widget build(BuildContext context) => Card(margin: const EdgeInsets.only(bottom: 8), child: ListTile(title: Text('${position.side.toUpperCase()} ${position.symbol}'), subtitle: Text('${position.volume} lot · Open ${position.priceOpen} · SL ${position.sl} · TP ${position.tp}'), trailing: Text(position.profit.toStringAsFixed(2), style: TextStyle(color: position.profit >= 0 ? Colors.green : Colors.red, fontWeight: FontWeight.bold))));
 }
 
 class QuoteTile extends StatelessWidget {
