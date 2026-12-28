@@ -1,7 +1,7 @@
-name: day_trader_mobile
-description: Mobile trading workflow with live delayed quotes and guarded Alpaca order routing.
+name: forex_mt5_mobile
+description: Forex trading mobile app with live MT5 quotes and guarded broker execution.
 publish_to: "none"
-version: 0.1.0+1
+version: 0.2.0+2
 
 environment:
   sdk: ">=3.3.0 <4.0.0"
@@ -11,6 +11,7 @@ dependencies:
     sdk: flutter
   http: ^1.2.2
   intl: ^0.19.0
+  flutter_secure_storage: ^9.2.2
 
 dev_dependencies:
   flutter_test:
